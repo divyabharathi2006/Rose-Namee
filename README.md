@@ -14,7 +14,9 @@
   <a href="https://github.com/divyabharathi2006/Rose-Namee/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/divyabharathi2006/Rose-Namee?style=for-the-badge&color=ff6b9d" /></a>
   <a href="https://github.com/divyabharathi2006/Rose-Namee/network/members"><img alt="Forks" src="https://img.shields.io/github/forks/divyabharathi2006/Rose-Namee?style=for-the-badge&color=9d79e7" /></a>
   <br /><br />
-  <a href="#-launch-the-experience">Launch</a> · <a href="#-the-cinematic-sequence">Cinematic sequence</a> · <a href="#-inside-the-engine">Engine</a> · <a href="#-controls">Controls</a>
+  <a href="https://divyabharathi2006.github.io/Rose-Namee/"><img alt="Launch Website" src="https://img.shields.io/badge/Launch-Live_Experience-ff477e?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <br /><br />
+  <a href="https://divyabharathi2006.github.io/Rose-Namee/">Launch Website</a> · <a href="#-the-cinematic-sequence">Cinematic sequence</a> · <a href="#-inside-the-engine">Engine</a> · <a href="#-controls">Controls</a>
 </div>
 
 ---
@@ -123,6 +125,8 @@ No framework, backend, database or npm installation is required to launch the pr
 The panel streams the source in order; it is not a line-by-line JavaScript debugger.
 
 ## 🚀 Launch the experience
+
+[**🌹 Launch the live website**](https://divyabharathi2006.github.io/Rose-Namee/)
 
 ### Option 1 — Open locally
 
