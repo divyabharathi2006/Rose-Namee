@@ -1,3 +1,9 @@
+<!-- cinematic-vfx-2026:begin -->
+<p align="center">
+  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="ROSE NOVA — FLOWER BLOOM / MULTILINGUAL NAME ART" />
+</p>
+<!-- cinematic-vfx-2026:end -->
+
 <div align="center">
   <img src="./rose-nova.svg" width="100%" alt="Rose Namee — animated cosmic rose and Divyabharathi title" />
 
