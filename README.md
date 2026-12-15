@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/rose-nova.svg" width="100%" alt="Rose Namee — animated cosmic rose and Divyabharathi title" />
+  <img src="./rose-nova.svg" width="100%" alt="Rose Namee — animated cosmic rose and Divyabharathi title" />
 
   <h1>🌹 ROSE-NAMEE | ROSE NOVA</h1>
   <p><em>One name. A thousand petals. An entire universe.</em></p>
@@ -164,8 +164,7 @@ Rose-Namee/
 ├── style.css           # Cinematic layout, typography and responsive styling
 ├── garden.js           # Catalog, geometry, animation and code viewer
 ├── README.md           # Project documentation
-└── assets/
-    └── rose-nova.svg   # Animated README artwork (documentation only)
+└── rose-nova.svg   # Animated README artwork (documentation only)
 ```
 
 ## 🧪 Explore and customize
