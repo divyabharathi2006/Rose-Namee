@@ -1,7 +1,22 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="ROSE NOVA — FLOWER BLOOM / MULTILINGUAL NAME ART" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+<div align="center">
+
+*One name. A thousand petals. An entire universe.*
+
+**Divyabharathi · திவ்யபாரதி**
+
+</div>
+
+## The visual story
+
+> From a flower of multilingual typography to a luminous burst of text: a procedural artwork built in the browser.
+
+**Bloom** ⟶ **Collapse** ⟶ **Supernova**
+
+See the original documentation below for the actual animation controls and source files.
+
 <!-- cinematic-vfx-2026:end -->
 
 <div align="center">
